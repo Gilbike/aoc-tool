@@ -75,6 +75,11 @@ func load() bool {
 			continue
 		}
 
+		valueCleaned := strings.TrimSpace(parts[1])
+		if valueCleaned == "" {
+			continue
+		}
+
 		data[parts[0]] = strings.TrimSpace(parts[1])
 	}
 
