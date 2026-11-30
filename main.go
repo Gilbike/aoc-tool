@@ -12,6 +12,7 @@ import (
 
 	"github.com/Gilbike/aoc-tool/config"
 	"github.com/Gilbike/aoc-tool/console"
+	"github.com/Gilbike/aoc-tool/submission"
 	"github.com/urfave/cli/v3"
 )
 
@@ -125,11 +126,13 @@ func main() {
 		},
 	}
 
+	submitCommand := submission.CreateCommand(currentYear)
+
 	command := &cli.Command{
 		Name:        "aoc-tool",
 		Description: "Advent Of Code helper tools for input fetching and submitting\nUse aoc-tool init to get started",
 		Usage:       "Advent Of Code CLI Tool",
-		Commands:    []*cli.Command{initCommand, inputCommand},
+		Commands:    []*cli.Command{initCommand, inputCommand, submitCommand},
 	}
 
 	if err := command.Run(context.Background(), os.Args); err != nil {
