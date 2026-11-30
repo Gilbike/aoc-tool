@@ -38,7 +38,7 @@ For more usage use `aoc-tool -h`
 
 ### Submitting
 
-You can submit answers quickly with one command. Set the `AOC_RUN` variable in the config to your command of choice. The command reads the stdout of your command and submits that straight to Advent of Code.
+You can submit answers quickly with the `aoc-tool submit [day]` command. Set the `AOC_RUN` variable in the config to your command of choice. The command reads the stdout of your command and submits that straight to Advent of Code.
 
 The year can be specified with `-y or --year` flag.
 The part can be specified with `-p or --part` flag (always defaults to the first part).
