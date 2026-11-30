@@ -9,7 +9,7 @@ import (
 
 const configFileName = ".aoc-tool.env"
 const configDefaultContent = "AOC_SESSION=\nAOC_RUN="
-const gitignoreContent = ".aoctool.env"
+const gitignoreContent = "\n\n.aoctool.env"
 
 var loaded bool = false
 var data map[string]string = map[string]string{}
